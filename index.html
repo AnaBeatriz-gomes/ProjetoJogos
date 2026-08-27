@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <div class="login-box">
+
+            <h1>Sistema de Login</h1>
+            <p class="subtitulo">Informe seus dados para acessar o sistema.</p>
+
+            <form id="loginForm">
+
+                <label for="login">Login</label>
+                <input 
+                    type="text" 
+                    id="login" 
+                    placeholder="Digite seu login"
+                    autocomplete="username"
+                >
+
+                <label for="senha">Senha</label>
+                <input 
+                    type="password" 
+                    id="senha" 
+                    placeholder="Digite sua senha"
+                    autocomplete="current-password"
+                >
+
+                <button type="submit" id="btnEntrar">
+                    Entrar
+                </button>
+
+            </form>
+
+            <div id="mensagem" class="mensagem"></div>
+
+            <div id="contador" class="contador"></div>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
